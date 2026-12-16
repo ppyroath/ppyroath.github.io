@@ -9,9 +9,17 @@ export interface GameEvent {
 
 export const pgrEvents: GameEvent[] = [
   {
+    name: "Let There Be Tomorrow",
+    startTime: "2026-12-17T05:00:00Z",
+    endTime: "2027-01-28T05:00:00Z",
+    image: "https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797264000000/0joxdo8yzkn38zdzx6-1797326417094.png",
+    link: "https://pgr.kurogame.net/news/5942",
+    description: "Let There Be Tomorrow update. Click for more details."
+  },
+  {
     name: "A Comet's Afterglow",
     startTime: "2026-11-05T05:00:00Z",
-    endTime: "2026-12-16T23:00:00Z",
+    endTime: "2026-12-17T05:00:00Z",
     image: new URL('../assets/pgr/images/a-comets-afterglow.webp', import.meta.url).href,
     link: "https://pgr.kurogame.net/news/5686",
     description: "New story chapter, new frame: Leia: Fortunaster. Click for more details."
