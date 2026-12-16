@@ -2,6 +2,154 @@ import type { PatchTimeline } from './wuwaTimeline';
 
 export const pgrTimelineData: PatchTimeline[] = [
   {
+  patchName: "Let There Be Tomorrow",
+  patchVersion: "Global",
+  startTime: "2026-12-17T05:00:00Z",
+  endTime: "2027-01-27T23:00:00Z",
+  events: [
+  {
+    name: 'Chaos S-Rank Omni Character',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'gacha',
+    description: 'Phylotree Nexus Research. 100% chance to get Chaos upon getting an S-Rank Omni Character. Shares guarantee with Themed Construct Research.'
+  },
+  {
+    name: 'Atropos\' Verdict 6★ Weapon',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'gacha',
+    description: 'Chaos Exclusive 6★ Weapon available through the Phylotree Nexus Weapon Target Research Pool.'
+  },
+  {
+    name: 'Tyammat S-Rank CUB',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'gacha',
+    description: '100% chance to get Tyammat upon getting an S-Rank CUB in the Phylotree Nexus CUB Research Pool.'
+  },
+  {
+    name: 'Phylotree Nexus Rerun',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'gacha',
+    description: 'Rerun of Lucia: Inverse Crown, her 6★ Weapon Lightless Dusk and S-Rank CUB Allos.'
+  },
+  {
+    name: 'New and Rerun Coatings',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'gacha',
+    description: 'New: Odyssey of All Beings (Chaos), Hardcore Service (Helentine: Lacrimosa), weapon coatings Gray Plumes of Genesis and Lethal Pruner. Rerun: Nightshroud Coronet (Lucia: Inverse Crown), Evernight Solitude.'
+  },
+  {
+    name: 'The Sword\'s Reflection Coating Research',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'gacha',
+    description: 'Research with Fleeting Leaf. Rewards include SFX Coating The Sword\'s Reflection for Lucia: Inverse Crown and scene The Sword Within.'
+  },
+  {
+    name: 'Anniversary Limited Research Pool',
+    startTime: '2026-12-31T10:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'gacha',
+    description: 'Anniversary and Anniversary Fate pools. Select one S-Rank character (up to Helentine: Lacrimosa) for a 100% rate upon getting an S-Rank.'
+  },
+  {
+    name: 'Main Story: Let There Be Tomorrow',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'event',
+    description: 'New Main Story chapter. Requires clearing Main Story 1-12.'
+  },
+  {
+    name: 'Tactical Assessment Manual: The Last Ember File',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'event',
+    description: 'Complete rating missions to grant Intel Value and unlock rewards, including Generic - Final Alternate Coating for Chaos.'
+  },
+  {
+    name: 'Dream Ferrier\'s Wish: Character Trial Stage',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'event',
+    description: 'Trial Stage for Chaos to learn basic controls and earn collectibles and training materials.'
+  },
+  {
+    name: '7-Day Sign-In Rewards',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T05:00:00Z',
+    type: 'event',
+    description: 'Sign in for 7 days total to claim all rewards, including Generic - Final Alternate Coating for Bianca: Crepuscule.'
+  },
+  {
+    name: 'Dawn of New Tidings Sign-In',
+    startTime: '2027-01-01T05:00:00Z',
+    endTime: '2027-01-10T05:00:00Z',
+    type: 'event',
+    description: 'Sign in for 3 days to claim Event Construct R&D Ticket x250, Serum Bundle and a stamp.'
+  },
+  {
+    name: 'Chorale Through Time Sign-In',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'event',
+    description: 'Sign in for 3 days to claim Event Construct R&D Ticket x2500, Honor Medal VII and The First Spark Bundle.'
+  },
+  {
+    name: 'Dream\'s Rebirth',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'event',
+    description: 'Sign in during the event to get a total of 14 free research attempts across several research pools.'
+  },
+  {
+    name: 'Fledged Perfection Total Spending Event',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T23:00:00Z',
+    type: 'event',
+    description: 'Spend 6/30/128/328/648 Rainbow Cards for tiered rewards, including a Fledged Perfection Coating Choice.'
+  },
+  {
+    name: 'Hyperlink Array',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T05:00:00Z',
+    type: 'event',
+    description: 'Holographic battlefield with gear and combat forms. Rewards include Event Construct R&D Ticket x2,000 and Trade Voucher x1,500.'
+  },
+  {
+    name: 'Stellar Rush',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-27T05:00:00Z',
+    type: 'event',
+    description: 'Team competition with 11 matches from Dec 17 to Dec 27. Support and predict to earn Stellar Crankshaft for the Event Shop.'
+  },
+  {
+    name: 'Wrought in Crimson',
+    startTime: '2026-12-31T10:00:00Z',
+    endTime: '2027-01-27T05:00:00Z',
+    type: 'event',
+    description: 'Reposition, recolor and reshape the sculpture across 4 chapters.'
+  },
+  {
+    name: 'Rapid Pursuit',
+    startTime: '2026-12-17T05:00:00Z',
+    endTime: '2027-01-11T05:00:00Z',
+    type: 'event',
+    description: '4 bounty stages with 3 difficulties each. Rewards include the Collectible Emerge Transformed.'
+  },
+  {
+    name: 'Tactical Analysis Compilation',
+    startTime: '2027-01-07T10:00:00Z',
+    endTime: '2027-01-27T05:00:00Z',
+    type: 'event',
+    description: '5 stages recreating highlights from past versions with default-configuration characters.'
+  }
+]
+},
+  {
   patchName: "A Comet's Afterglow",
   patchVersion: "Global",
   startTime: "2026-11-05T05:00:00Z",
